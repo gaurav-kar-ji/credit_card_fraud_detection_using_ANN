@@ -1,6 +1,6 @@
 # Credit Card Fraud Detection Ensemble(ANN and xgboost)
 
-Fraud Sentinel is a Kaggle-powered fraud detection pipeline built using an **Aggressive Ensemble System (ANN + XGBoost)**.  
+This project is a Kaggle-powered fraud detection pipeline built using an **Aggressive Ensemble System (ANN + XGBoost)**.  
 It identifies fraudulent credit card transactions with extremely high recall using a hybrid model that merges deep neural learning with gradient-boosted tree logic: **Pattern Model + Decision Model**.
 
 ---
